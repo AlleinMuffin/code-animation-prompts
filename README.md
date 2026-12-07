@@ -50,7 +50,7 @@
 **复制下面整段，粘贴给 Claude Code 或 Codex：**
 
 ```text
-请将 https://github.com/XiaoyeCodes/code-animation-prompts 安装为当前编程助手可用的 skill。
+请将 https://github.com/AlleinMuffin/code-animation-prompts安装为当前编程助手可用的 skill。
 
 1. 将仓库下载到合适的本地目录；若已有同名目录，先检查内容，不覆盖已有改动。
 2. 阅读 README.md、docs/INSTALL.md 和 skills/code-animation-prompts/SKILL.md。
